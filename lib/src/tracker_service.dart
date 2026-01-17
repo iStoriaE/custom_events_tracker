@@ -113,9 +113,9 @@ class TrackerService {
 
       // 4) Check connectivity:
       final connResult = await Connectivity().checkConnectivity();
-      final isOnline =
-          (connResult == ConnectivityResult.wifi ||
-          connResult == ConnectivityResult.mobile);
+      final isOnline = connResult.any(
+        (e) => e == ConnectivityResult.wifi || e == ConnectivityResult.mobile,
+      );
 
       if (isOnline) {
         final success = await _sendEventToServer(event: event);

@@ -1,7 +1,12 @@
 # Changelog
 
-## [0.2.0] - 2025-06-17
-- Enahnce readme file.
+## [0.2.3] - 2025-01-17
+### Fix:
+- Fixed connectivity check to handle `List<ConnectivityResult>` return type from `connectivity_plus` 6.x
+- Updated minimum `connectivity_plus` version to 6.0.1
+
+## [0.2.2] - 2025-06-17
+- Enhance readme file.
 
 ## [0.2.0] - 2025-06-17
 ### Feature:

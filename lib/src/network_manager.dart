@@ -17,8 +17,9 @@ class NetworkManager {
   /// Call once (in TrackerService.initialize) to start listening.
   void initialize() {
     _connectivity.onConnectivityChanged.listen((result) {
-      if (result == ConnectivityResult.wifi ||
-          result == ConnectivityResult.mobile) {
+      if (result.any(
+        (e) => e == ConnectivityResult.mobile || e == ConnectivityResult.wifi,
+      )) {
         _controller.add(NetworkStatus.online);
       } else {
         _controller.add(NetworkStatus.offline);

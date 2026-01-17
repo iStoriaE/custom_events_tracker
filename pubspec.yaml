@@ -1,7 +1,7 @@
 name: custom_events_tracker
 description: "A simple and extensible event tracking library for Flutter/Dart apps that logs events
   and sends them to your backend API."
-version: 0.2.2
+version: 0.2.3
 homepage: https://github.com/iStoriaE/custom_events_tracker
 
 environment:
@@ -17,7 +17,7 @@ dependencies:
   hive_ce_flutter: ^2.3.1
 
   # Connectivity and networking as before
-  connectivity_plus: ^5.0.2
+  connectivity_plus: ">=6.0.1 <7.0.0"
   http: ^1.4.0
   uuid: ^4.5.1
   intl: ^0.20.2
